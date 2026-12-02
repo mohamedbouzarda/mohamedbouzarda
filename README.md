@@ -69,7 +69,7 @@
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-Familiarity with cloud infrastructure concepts: VCN, CIDR, public and private subnets, Internet Gateway, compute instances and IP addressing.
+Familiarity with cloud infrastructure concepts: VPC/VCN, CIDR, public and private subnets, route tables, Internet Gateway, compute instances, and IP addressing.
 
 **Testing & Quality**
 
