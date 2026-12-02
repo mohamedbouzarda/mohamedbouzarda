@@ -1,45 +1,93 @@
-# Hi, I'm Mohamed Bouzarda 👋
+# 👋 Hi, I'm Mohamed Bouzarda
 
-**State Engineer in Computer Science & Networks | Backend & Full-Stack Developer**
+### State Engineer in Computer Science & Networks | Backend & Full-Stack Developer
 
-I'm a software engineer from Morocco, passionate about software engineering, backend development, and cloud technologies. I enjoy designing and building scalable web applications and solving real-world problems.
+💻 Software Engineer from Morocco passionate about **Backend Development, Software Engineering and Cloud Technologies**.
+
+I enjoy building scalable applications, designing REST APIs, and developing solutions to real-world problems.
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. AlterX – Change Management Platform
+### 🏢 AlterX — Change Enablement Platform
+
 **Professional Project · DXC Technology · Final-Year Internship**
 
-Contributed to the development of a backend microservices-based platform for Change Enablement.
+Contributed to the development of a backend microservices-based platform designed to support the Change Enablement process.
 
-**Microservices:**
-- [Review Service](https://github.com/mohamedbouzarda/alterx-review-service)
-- [Incident Service](https://github.com/mohamedbouzarda/alterx-incident-service)
-- [Change Service](https://github.com/mohamedbouzarda/alterx-change-service)
-- [User Service](https://github.com/mohamedbouzarda/alterx-user-service)
-- [Organization Service](https://github.com/mohamedbouzarda/alterx-org-service)
-- [Notification Service](https://github.com/mohamedbouzarda/alterx-notification-service)
+**Backend Microservices**
 
-**Technologies:** Java, Spring Boot, PostgreSQL, Kafka, Keycloak, Docker, GitHub Actions.
+| Microservice         |                                     Repository                                    |
+| :------------------- | :-------------------------------------------------------------------------------: |
+| Review Service       |    [View Repository](https://github.com/mohamedbouzarda/alterx-review-service)    |
+| Incident Service     |   [View Repository](https://github.com/mohamedbouzarda/alterx-incident-service)   |
+| Change Service       |    [View Repository](https://github.com/mohamedbouzarda/alterx-change-service)    |
+| User Service         |     [View Repository](https://github.com/mohamedbouzarda/alterx-user-service)     |
+| Organization Service |      [View Repository](https://github.com/mohamedbouzarda/alterx-org-service)     |
+| Notification Service | [View Repository](https://github.com/mohamedbouzarda/alterx-notification-service) |
 
-### 2. TaskFlow – Full-Stack Task Management
+**Technologies**
+
+
+
+
+
+\
+
+
+---
+
+### 📋 TaskFlow — Full-Stack Task Management
+
 **Personal Project**
 
-A full-stack task management application featuring secure authentication, task management, dashboards, statistics, filtering, and pagination.
+A full-stack task management application featuring secure JWT authentication, task management, dashboards, statistics, filtering, pagination, and deadline tracking.
 
-**Technologies:** Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, JWT, Docker, Nginx.
+**Technologies**
 
-🔗 [View TaskFlow on GitHub](https://github.com/mohamedbouzarda/taskflow)
+
+
+
+
+\
+
+
+🔗 [**Explore TaskFlow Repository**](https://github.com/mohamedbouzarda/taskflow)
+
+---
 
 ## 🛠️ Technical Skills
 
-- **Languages:** Java, Python, TypeScript, JavaScript, SQL
-- **Backend:** Spring Boot, NestJS, REST APIs
-- **Frontend:** Angular, React, Next.js
-- **Databases:** PostgreSQL, MySQL
-- **DevOps & Cloud:** Docker, GitHub Actions, Nginx, Linux
-- **Tools:** Git, GitHub, Postman, Maven
+**Programming Languages**
 
-## 📫 Connect With Me
 
-- [LinkedIn](linkedin.com/in/mohamed-bouzarda-45937a2a5)
-- [GitHub](https://github.com/mohamedbouzarda)
+
+
+\
+
+
+**Backend & Frameworks**
+
+
+
+
+\
+
+
+**Databases, DevOps & Tools**
+
+
+
+
+
+\
+
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/mohamed-bouzarda-45937a2a5/](https://www.linkedin.com/in/mohamed-bouzarda-45937a2a5/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/mohamedbouzarda](https://github.com/mohamedbouzarda)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+
+📍 Morocco
