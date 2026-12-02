@@ -127,11 +127,14 @@ Application web permettant de gérer ses tâches avec authentification sécuris�
 
 ---
 
+
 ## 📫 Me contacter
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bouzarda-45937a2a5/)
-[![Email](https://img.shields.io/badge/Email-Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedbouzarda08@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Mon_profil-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamedbouzarda)
+
+📧 **Email :** [mohamedbouzarda08@gmail.com](mailto:mohamedbouzarda08@gmail.com)
+
 
 📍 Maroc · Disponible pour de nouvelles opportunités
 
