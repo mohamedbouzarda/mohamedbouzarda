@@ -71,15 +71,22 @@
 
 Familiarity with cloud infrastructure concepts: VPC/VCN, CIDR, public and private subnets, route tables, Internet Gateway, compute instances, and IP addressing.
 
+
 **Testing & Quality**
 
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Project Management & Methodologies**
+
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-2496ED?style=for-the-badge)
 
 ---
+
 
 ## 👨‍💻 À propos
 
