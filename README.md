@@ -6,7 +6,7 @@ I'm a software engineer from Morocco, passionate about software engineering, bac
 
 ## 🚀 Featured Projects
 
-### 1. AlterX – Change Enablement Platform
+### 1. AlterX – Change Management Platform
 **Professional Project · DXC Technology · Final-Year Internship**
 
 Contributed to the development of a backend microservices-based platform for Change Enablement.
@@ -18,7 +18,6 @@ Contributed to the development of a backend microservices-based platform for Cha
 - [User Service](https://github.com/mohamedbouzarda/alterx-user-service)
 - [Organization Service](https://github.com/mohamedbouzarda/alterx-org-service)
 - [Notification Service](https://github.com/mohamedbouzarda/alterx-notification-service)
-- [Scheduler Service](https://github.com/mohamedbouzarda/alterx-scheduler-service) *(Coming soon)*
 
 **Technologies:** Java, Spring Boot, PostgreSQL, Kafka, Keycloak, Docker, GitHub Actions.
 
