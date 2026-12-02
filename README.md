@@ -1,92 +1,131 @@
-<!-- HEADER -->
+# Mohamed Bouzarda
 
-<div align="center">
-
-# MOHAMED BOUZARDA
-
-### Ingénieur d'État en Informatique et Réseaux
-**Backend & Full-Stack Developer**
-
-*Concevoir · Développer · Déployer*
-
-Ingénieur passionné par le génie logiciel, les architectures Backend, le développement Full-Stack et les technologies Cloud & DevOps.
-
-</div>
+### Ingénieur d'État en Informatique et Réseaux | Développeur Backend & Full-Stack
 
 ---
 
-## 01 / PROJETS
+## 🧰 Tech Stack
 
-### ⚡ ALTERX
-**Plateforme de Change Enablement**
+**Langages**
 
-`PROJET PROFESSIONNEL` · `DXC TECHNOLOGY` · `PFE`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-Contribution au développement d'une plateforme de Change Management reposant sur une architecture microservices.
+**Backend & Frameworks**
 
-**MICROSERVICES BACKEND**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-| Service | Repository |
-|:--|:--|
-| Review | [↗ alterx-review-service](https://github.com/mohamedbouzarda/alterx-review-service) |
-| Incident | [↗ alterx-incident-service](https://github.com/mohamedbouzarda/alterx-incident-service) |
-| Change | [↗ alterx-change-service](https://github.com/mohamedbouzarda/alterx-change-service) |
-| User | [↗ alterx-user-service](https://github.com/mohamedbouzarda/alterx-user-service) |
-| Organization | [↗ alterx-org-service](https://github.com/mohamedbouzarda/alterx-org-service) |
-| Notification | [↗ alterx-notification-service](https://github.com/mohamedbouzarda/alterx-notification-service) |
+**Frontend**
 
-**STACK TECHNIQUE**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-`Java` `Spring Boot` `PostgreSQL` `Apache Kafka` `Keycloak` `OAuth2` `JWT` `OpenFeign` `API Gateway` `Docker` `GitHub Actions` `JUnit` `Mockito` `Postman`
+**Bases de données & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Architecture & Sécurité**
+
+![Microservices](https://img.shields.io/badge/Microservices-333333?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![OpenFeign](https://img.shields.io/badge/OpenFeign-6DB33F?style=for-the-badge)
+![API Gateway](https://img.shields.io/badge/API_Gateway-333333?style=for-the-badge)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth2-3C3C3D?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**DevOps & Outils**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+
+**Cloud & Infrastructure — Fundamentals**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+Familiarity with cloud infrastructure concepts: VCN, CIDR, public and private subnets, Internet Gateway, compute instances and IP addressing.
+
+**Testing & Quality**
+
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ---
 
-### 🚀 TASKFLOW
-**Application Full-Stack de gestion des tâches**
+## 👨‍💻 À propos
 
-`PROJET PERSONNEL` · `FULL-STACK`
+Ingénieur d'État en Informatique et Réseaux, passionné par le génie logiciel, le développement Backend et Full-Stack ainsi que les technologies Cloud et DevOps.
 
-Conception et développement d'une application web de gestion des tâches intégrant une authentification sécurisée, des opérations CRUD, un tableau de bord, des statistiques, la recherche, les filtres, la pagination et le suivi des échéances.
-
-**STACK TECHNIQUE**
-
-`Next.js` `React` `TypeScript` `NestJS` `Node.js` `PostgreSQL` `Prisma` `JWT` `Docker` `Nginx` `Git` `GitHub Actions`
-
-<div align="center">
-
-[**↗ EXPLORER LE PROJET TASKFLOW**](https://github.com/mohamedbouzarda/taskflow)
-
-</div>
+J'aime concevoir et développer des applications web performantes, évolutives et répondant à des besoins réels.
 
 ---
 
-## 02 / COMPÉTENCES TECHNIQUES
+## 🚀 Projets
 
-| Domaine | Technologies |
-|:--|:--|
-| **Langages** | Java · Python · TypeScript · JavaScript · SQL |
-| **Backend** | Spring Boot · NestJS · Node.js · API REST |
-| **Frontend** | Angular · React · Next.js · HTML5 · CSS3 |
-| **Bases de données** | PostgreSQL · MySQL |
-| **Architecture** | Microservices · Apache Kafka · OpenFeign · API Gateway |
-| **Sécurité** | Keycloak · OAuth2 · JWT · RBAC |
-| **DevOps & Cloud** | Docker · GitHub Actions · CI/CD · Nginx · Linux · AWS · Oracle Cloud |
-| **Tests & Qualité** | JUnit · Mockito · Jest · Tests d'intégration |
-| **Outils** | Git · GitHub · Maven · Postman · Jira |
+### AlterX — Change Enablement Platform
+
+**Projet de fin d'études · DXC Technology**
+
+Contribution au développement de microservices Backend pour une plateforme de gestion du changement basée sur une architecture microservices.
+
+**Technologies :** Java, Spring Boot, PostgreSQL, Apache Kafka, Keycloak, OAuth2, JWT, OpenFeign, API Gateway, Docker, GitHub Actions, JUnit, Mockito.
+
+**Microservices :**
+
+- [Review Service](https://github.com/mohamedbouzarda/alterx-review-service)
+- [Incident Service](https://github.com/mohamedbouzarda/alterx-incident-service)
+- [Change Service](https://github.com/mohamedbouzarda/alterx-change-service)
+- [User Service](https://github.com/mohamedbouzarda/alterx-user-service)
+- [Organization Service](https://github.com/mohamedbouzarda/alterx-org-service)
+- [Notification Service](https://github.com/mohamedbouzarda/alterx-notification-service)
+
+### TaskFlow — Application de gestion des tâches
+
+**Projet personnel · Full-Stack**
+
+Application web permettant de gérer ses tâches avec authentification sécurisée, tableau de bord, recherche, filtres, pagination, statistiques, priorités et suivi des échéances.
+
+**Technologies :** Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, JWT, Docker, Docker Compose, Nginx, GitHub Actions.
+
+[Voir le projet sur GitHub](https://github.com/mohamedbouzarda/taskflow)
 
 ---
 
-## 03 / CONTACT
+## 📫 Me contacter
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bouzarda-45937a2a5/)
+[![Email](https://img.shields.io/badge/Email-Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedbouzarda08@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mon_profil-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamedbouzarda)
 
-**Construisons quelque chose ensemble.**
+📍 Maroc · Disponible pour de nouvelles opportunités
 
-Ouvert aux opportunités en développement Backend, Full-Stack et génie logiciel.
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bouzarda-45937a2a5/)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamedbouzarda)
-
-**MAROC**
-
-</div>
+**Domaines recherchés :** Développement Backend · Full-Stack · Génie logiciel
